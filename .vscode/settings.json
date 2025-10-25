@@ -1,0 +1,5 @@
+{
+  "javascript.format.insertTrailingCommas": false,
+  "typescript.format.insertTrailingCommas": false,
+  "prettier.trailingComma": "none"
+}
